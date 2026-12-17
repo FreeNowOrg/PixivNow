@@ -80,7 +80,7 @@ importers:
         version: 0.2.3
       '@vue/language-plugin-pug':
         specifier: ^3.3.5
-        version: 3.4.1
+        version: 3.4.2
       '@vueuse/core':
         specifier: ^14.3.0
         version: 14.4.0(vue@3.5.47(typescript@6.0.3))
@@ -2142,8 +2142,8 @@ packages:
   '@vue/devtools-shared@8.2.1':
     resolution: {integrity: sha512-Fkac7lUdGReh6pVOi3AYPRGe82LQqRmAfThW7RRligOAP0ZA/Z1z9XLHDM9dv34pV2HRc79DK8uKPeG2fLnA/g==}
 
-  '@vue/language-plugin-pug@3.4.1':
-    resolution: {integrity: sha512-VmUfqZpZzvOOksBLhYa45d1dsaSjI2PlMFvlgUwxrLWgn2XvZOHdA2rRozeXNuALEHq4nfyStuSHADAaGpX98g==}
+  '@vue/language-plugin-pug@3.4.2':
+    resolution: {integrity: sha512-3mbKiBa48UwYmZoD0NsJmbnQ/WsqAIO+a8ViNYHhB2LJbV6KHNwcb0CIZE/hGlFT66AETBIpdKUbx3QiLbYIKA==}
 
   '@vue/reactivity@3.5.47':
     resolution: {integrity: sha512-6iuspHOyn9yenqhwELQiOeBa+JX3bpLVadwg8cwNkslqcOJZHuSUsbF7EUw92nV4ifKjZzF78EQnLThHwOnfAA==}
@@ -7670,7 +7670,7 @@ snapshots:
 
   '@vue/devtools-shared@8.2.1': {}
 
-  '@vue/language-plugin-pug@3.4.1':
+  '@vue/language-plugin-pug@3.4.2':
     dependencies:
       '@volar/source-map': 2.4.33
       muggle-string: 0.4.1
