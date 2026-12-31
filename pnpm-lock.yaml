@@ -65,7 +65,7 @@ importers:
         version: 3.6.0(prettier@3.10.3)
       '@tabler/icons-vue':
         specifier: ^3.44.0
-        version: 3.64.0(vue@3.5.48(typescript@6.0.3))
+        version: 3.65.0(vue@3.5.48(typescript@6.0.3))
       '@types/gif.js':
         specifier: ^0.2.5
         version: 0.2.5
@@ -1912,13 +1912,13 @@ packages:
   '@speed-highlight/core@1.2.23':
     resolution: {integrity: sha512-iRoq6i6JDJP6Mt2A5JaPvzw0pgYHH6k92ij+yXiTrB7T2y9N789aWE3EHWj/5ztlJBokcCBja3iYLVdu5wgnkg==}
 
-  '@tabler/icons-vue@3.64.0':
-    resolution: {integrity: sha512-gv31TyncF2dTq0wb1uJeoHDDyi6sRm40aSciduCIJCYyJ1DqluWnrCcYwcO6Xu28SrVHM0xQqe90taLXkMxZDw==}
+  '@tabler/icons-vue@3.65.0':
+    resolution: {integrity: sha512-JKXAeckZjpNhwfSKTosqmSkpPnrsakWZnYd9ghG7mNkwq8aXtVaFophpaJ53iaJiFXCilHMlbE43ezgJ0cn39A==}
     peerDependencies:
       vue: '>=3.0.1'
 
-  '@tabler/icons@3.64.0':
-    resolution: {integrity: sha512-m+HyW4yDcWhYY1nwFvSvgwx4rjKiGmPKLXsjfW3+WqMNfmOVybBRRwamQ7f6V1Da4DaLWN72To6KOgD/3G/huA==}
+  '@tabler/icons@3.65.0':
+    resolution: {integrity: sha512-1ZtQLOzqKc9zOo+dSIjOzeL3WIlm7I9e6o2oMDI/cPcgHDPiO5srk58Oz9VkKeeNX0eQC0/F63RSF3QdgOLyyw==}
 
   '@types/dom-mediacapture-transform@0.1.12':
     resolution: {integrity: sha512-d7/QsLRwF864A5mgIM/YrfiglHoYn7zgCcAoJgW404r+2DwnNr7EBbLnCWpmOMgH8y0te73L1AV6H1bmauaWFw==}
@@ -7287,12 +7287,12 @@ snapshots:
 
   '@speed-highlight/core@1.2.23': {}
 
-  '@tabler/icons-vue@3.64.0(vue@3.5.48(typescript@6.0.3))':
+  '@tabler/icons-vue@3.65.0(vue@3.5.48(typescript@6.0.3))':
     dependencies:
-      '@tabler/icons': 3.64.0
+      '@tabler/icons': 3.65.0
       vue: 3.5.48(typescript@6.0.3)
 
-  '@tabler/icons@3.64.0': {}
+  '@tabler/icons@3.65.0': {}
 
   '@types/dom-mediacapture-transform@0.1.12':
     dependencies:
